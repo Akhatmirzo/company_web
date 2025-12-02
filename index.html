@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechVision - Digital Solutions for Tomorrow</title>
+
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="nav-container">
+        <a href="#" class="logo">
+          <i class="fas fa-cube"></i>
+          TechVision
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <canvas id="particles-canvas"></canvas>
+      <div class="hero-content">
+        <h1>Innovating Digital Solutions</h1>
+        <p>
+          We transform ideas into powerful digital experiences that drive growth
+          and success for your business.
+        </p>
+        <div class="cta-buttons">
+          <a href="#services" class="btn btn-primary">Our Services</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>About Us</h2>
+          <p>
+            Learn more about our mission, vision, and the passionate team behind
+            TechVision
+          </p>
+        </div>
+        <div class="about-content">
+          <div class="about-text reveal">
+            <h3>Building Tomorrow's Digital World Today</h3>
+            <p>
+              Founded in 2020, TechVision has been at the forefront of digital
+              innovation, helping businesses transform their operations and
+              connect with customers in meaningful ways.
+            </p>
+            <p>
+              Our team of experts combines technical excellence with creative
+              thinking to deliver solutions that not only meet but exceed
+              expectations. We believe in the power of technology to solve
+              real-world problems and create opportunities.
+            </p>
+            <p>
+              With a client-centric approach and commitment to quality, we've
+              successfully completed over 200 projects across various
+              industries, earning trust and recognition for our innovative
+              solutions.
+            </p>
+          </div>
+          <div class="about-image reveal">
+            <img
+              src="https://picsum.photos/seed/techvision/600/400.jpg"
+              alt="About TechVision"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Our Services</h2>
+          <p>Comprehensive digital solutions tailored to your business needs</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3>Web Development</h3>
+            <p>
+              Custom websites and web applications built with modern
+              technologies to deliver exceptional user experiences.
+            </p>
+            <a href="#" class="btn btn-outline">Learn More</a>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h3>Mobile Apps</h3>
+            <p>
+              Native and cross-platform mobile applications that engage users
+              and drive business growth.
+            </p>
+            <a href="#" class="btn btn-outline">Learn More</a>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fas fa-cloud"></i>
+            </div>
+            <h3>Cloud Solutions</h3>
+            <p>
+              Scalable cloud infrastructure and services that optimize
+              performance and reduce operational costs.
+            </p>
+            <a href="#" class="btn btn-outline">Learn More</a>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+            <h3>Digital Marketing</h3>
+            <p>
+              Data-driven marketing strategies that increase brand visibility
+              and drive conversions.
+            </p>
+            <a href="#" class="btn btn-outline">Learn More</a>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>Cybersecurity</h3>
+            <p>
+              Comprehensive security solutions to protect your digital assets
+              from evolving threats.
+            </p>
+            <a href="#" class="btn btn-outline">Learn More</a>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h3>IT Consulting</h3>
+            <p>
+              Strategic technology consulting to align your IT infrastructure
+              with business goals.
+            </p>
+            <a href="#" class="btn btn-outline">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Meet Our Team</h2>
+          <p>The talented individuals behind TechVision's success</p>
+        </div>
+        <div class="team-grid">
+          <div class="team-member reveal">
+            <div class="member-image">
+              <img
+                src="https://picsum.photos/seed/ceo/300/300.jpg"
+                alt="John Doe"
+              />
+            </div>
+            <div class="member-info">
+              <h3>John Doe</h3>
+              <p>CEO & Founder</p>
+              <div class="member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member reveal">
+            <div class="member-image">
+              <img
+                src="https://picsum.photos/seed/cto/300/300.jpg"
+                alt="Jane Smith"
+              />
+            </div>
+            <div class="member-info">
+              <h3>Jane Smith</h3>
+              <p>CTO</p>
+              <div class="member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member reveal">
+            <div class="member-image">
+              <img
+                src="https://picsum.photos/seed/designer/300/300.jpg"
+                alt="Mike Johnson"
+              />
+            </div>
+            <div class="member-info">
+              <h3>Mike Johnson</h3>
+              <p>Head of Design</p>
+              <div class="member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-dribbble"></i></a>
+                <a href="#"><i class="fab fa-behance"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="team-member reveal">
+            <div class="member-image">
+              <img
+                src="https://picsum.photos/seed/marketing/300/300.jpg"
+                alt="Sarah Williams"
+              />
+            </div>
+            <div class="member-info">
+              <h3>Sarah Williams</h3>
+              <p>Marketing Director</p>
+              <div class="member-social">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-title reveal">
+          <h2>Get In Touch</h2>
+          <p>
+            Have a project in mind? Let's discuss how we can help bring your
+            vision to life
+          </p>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>TechVision</h3>
+            <p>
+              Innovating digital solutions that transform businesses and create
+              meaningful connections with customers.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#team">Team</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Services</h3>
+            <ul>
+              <li><a href="#">Web Development</a></li>
+              <li><a href="#">Mobile Apps</a></li>
+              <li><a href="#">Cloud Solutions</a></li>
+              <li><a href="#">Digital Marketing</a></li>
+              <li><a href="#">Cybersecurity</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Contact Info</h3>
+            <ul>
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 123 Tech Street, Silicon
+                Valley, CA 94025
+              </li>
+              <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+              <li><i class="fas fa-envelope"></i> info@techvision.com</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2023 TechVision. All rights reserved. | Designed with
+            <i class="fas fa-heart" style="color: #ef4444"></i> by TechVision
+            Team
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Navigation Toggle
+      const hamburger = document.querySelector(".hamburger");
+      const navLinks = document.querySelector(".nav-links");
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navLinks.classList.toggle("active");
+      });
+
+      // Close mobile menu when clicking on a link
+      document.querySelectorAll(".nav-links a").forEach((link) => {
+        link.addEventListener("click", () => {
+          hamburger.classList.remove("active");
+          navLinks.classList.remove("active");
+        });
+      });
+
+      // Scroll Reveal Animation
+      function reveal() {
+        const reveals = document.querySelectorAll(".reveal");
+
+        reveals.forEach((element) => {
+          const windowHeight = window.innerHeight;
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 150;
+
+          if (elementTop < windowHeight - elementVisible) {
+            element.classList.add("active");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", reveal);
+      reveal(); // Initial check
+
+      // 3D Particle Animation for Hero Section
+      const canvas = document.getElementById("particles-canvas");
+      const ctx = canvas.getContext("2d");
+
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+
+      window.addEventListener("resize", () => {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      });
+
+      // Particle class
+      class Particle {
+        constructor() {
+          this.x = Math.random() * canvas.width;
+          this.y = Math.random() * canvas.height;
+          this.size = Math.random() * 3 + 1;
+          this.speedX = Math.random() * 0.5 - 0.25;
+          this.speedY = Math.random() * 0.5 - 0.25;
+          this.color = `rgba(37, 99, 235, ${Math.random() * 0.5 + 0.2})`;
+        }
+
+        update() {
+          this.x += this.speedX;
+          this.y += this.speedY;
+
+          if (this.x > canvas.width || this.x < 0) {
+            this.speedX = -this.speedX;
+          }
+
+          if (this.y > canvas.height || this.y < 0) {
+            this.speedY = -this.speedY;
+          }
+        }
+
+        draw() {
+          ctx.fillStyle = this.color;
+          ctx.beginPath();
+          ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      // Create particles
+      const particlesArray = [];
+      const numberOfParticles = 100;
+
+      function init() {
+        for (let i = 0; i < numberOfParticles; i++) {
+          particlesArray.push(new Particle());
+        }
+      }
+
+      // Connect particles with lines
+      function connect() {
+        for (let a = 0; a < particlesArray.length; a++) {
+          for (let b = a + 1; b < particlesArray.length; b++) {
+            const distance = Math.sqrt(
+              Math.pow(particlesArray[a].x - particlesArray[b].x, 2) +
+                Math.pow(particlesArray[a].y - particlesArray[b].y, 2)
+            );
+
+            if (distance < 100) {
+              ctx.strokeStyle = `rgba(37, 99, 235, ${
+                0.2 * (1 - distance / 100)
+              })`;
+              ctx.lineWidth = 0.5;
+              ctx.beginPath();
+              ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+              ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+              ctx.stroke();
+            }
+          }
+        }
+      }
+
+      // Animation loop
+      function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        for (let i = 0; i < particlesArray.length; i++) {
+          particlesArray[i].update();
+          particlesArray[i].draw();
+        }
+
+        connect();
+        requestAnimationFrame(animate);
+      }
+
+      init();
+      animate();
+
+      // Mouse interaction with particles
+      let mouseX = 0;
+      let mouseY = 0;
+
+      canvas.addEventListener("mousemove", (e) => {
+        mouseX = e.clientX;
+        mouseY = e.clientY;
+
+        for (let i = 0; i < particlesArray.length; i++) {
+          const dx = mouseX - particlesArray[i].x;
+          const dy = mouseY - particlesArray[i].y;
+          const distance = Math.sqrt(dx * dx + dy * dy);
+
+          if (distance < 100) {
+            const forceDirectionX = dx / distance;
+            const forceDirectionY = dy / distance;
+            const maxDistance = 100;
+            const force = (maxDistance - distance) / maxDistance;
+            const directionX = forceDirectionX * force * 2;
+            const directionY = forceDirectionY * force * 2;
+
+            particlesArray[i].x -= directionX;
+            particlesArray[i].y -= directionY;
+          }
+        }
+      });
+
+      // Contact Form Submission
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Get form values
+          const name = document.getElementById("name").value;
+          const email = document.getElementById("email").value;
+          const subject = document.getElementById("subject").value;
+          const message = document.getElementById("message").value;
+
+          // Here you would normally send the data to a server
+          // For this demo, we'll just show a success message
+          const formContainer = document.querySelector(".contact-form");
+          formContainer.innerHTML = `
+                <div style="text-align: center; padding: 2rem;">
+                    <i class="fas fa-check-circle" style="font-size: 4rem; color: #10b981; margin-bottom: 1rem;"></i>
+                    <h3 style="color: #1e293b; margin-bottom: 1rem;">Thank You, ${name}!</h3>
+                    <p style="color: #64748b;">Your message has been sent successfully. We'll get back to you soon.</p>
+                    <button class="btn btn-primary" style="margin-top: 1.5rem;" onclick="location.reload()">Send Another Message</button>
+                </div>
+            `;
+        });
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+
+          const targetId = this.getAttribute("href");
+          if (targetId === "#") return;
+
+          const targetElement = document.querySelector(targetId);
+          if (targetElement) {
+            const offsetTop = targetElement.offsetTop - 80;
+            window.scrollTo({
+              top: offsetTop,
+              behavior: "smooth",
+            });
+          }
+        });
+      });
+
+      // Add shadow to navigation on scroll
+      window.addEventListener("scroll", () => {
+        const nav = document.querySelector("nav");
+        if (window.scrollY > 50) {
+          nav.style.boxShadow = "0 5px 15px rgba(0, 0, 0, 0.1)";
+        } else {
+          nav.style.boxShadow = "0 2px 10px rgba(0, 0, 0, 0.05)";
+        }
+      });
+    </script>
+  </body>
+</html>
